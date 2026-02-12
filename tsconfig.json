@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,            /* 👈 Critical for Better Auth */
+    
+    /* Project Structure */
+    "rootDir": "./",
+    "outDir": "./dist",
+    "sourceMap": true,
+    
+    /* Allow importing JSON files (optional but useful) */
+    "resolveJsonModule": true
+  },
+  "include": ["."],
+  "exclude": ["node_modules"]
+}
